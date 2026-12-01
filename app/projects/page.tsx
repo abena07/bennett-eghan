@@ -15,6 +15,14 @@ export const metadata: Metadata = {
 
 const projects = [
   {
+    title: "venn",
+    description:
+      "one place to log everything you watch, read & listen to, and keep up with what your friends are into. waitlist is open.",
+    tech: ["next", "go", "postgresql", "cloudflare"],
+    demo: "https://joinvenn.uk/",
+    type: "personal",
+  },
+  {
     title: "stash",
     description:
       "a discord bot that saves the links you drop, reminds you to read them every week, keeps your notes in threads & syncs everything to obsidian.",
