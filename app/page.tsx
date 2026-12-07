@@ -109,7 +109,7 @@ export default function Home() {
           <span className="text-[#0B0F1F]">/</span>
 
           <a
-            href="https://bsky.app/profile/1bp7l.bsky.social"
+            href="https://bsky.app/profile/bennett-eghan.com"
             target="_blank"
             rel="noopener noreferrer"
             className="underline-wipe"
