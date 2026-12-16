@@ -27,3 +27,9 @@ next-env.d.ts
 .vercel
 .env*.local
 .env*
+
+# posts come from the obsidian vault when the site builds (scripts/pull-vault.mjs)
+/src/content/blog/*
+!/src/content/blog/.gitkeep
+/public/blog/vault/
+/.vault-cache/

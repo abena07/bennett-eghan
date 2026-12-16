@@ -30,6 +30,7 @@ function computeReadingTime(rawContent: string): number {
 }
 
 export function getPostSlugs(): string[] {
+  if (!fs.existsSync(BLOG_DIR)) return [];
   return fs
     .readdirSync(BLOG_DIR)
     .filter((f) => f.endsWith(".mdx"))
