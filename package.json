@@ -5,8 +5,9 @@
   "type": "module",
   "packageManager": "bun@1.1.38",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "posts": "node scripts/pull-vault.mjs",
+    "dev": "node scripts/pull-vault.mjs && next dev",
+    "build": "node scripts/pull-vault.mjs && next build",
     "start": "next start",
     "lint": "node ./node_modules/eslint/bin/eslint.js ."
   },
